@@ -1,0 +1,10 @@
+- This app will run in Kubernetes cluster
+- Cluster will host
+    - container registry
+    - mariadb
+    - nfs-server
+    - redis
+    - [Helm Operator](https://docs.fluxcd.io/projects/helm-operator)
+- [kaniko](https://github.com/GoogleContainerTools/kaniko) will build and push the docker images
+- Install the builds with helm chart (helm operator), use custom values
+- wildcard subdomain ingress to a domain. (cert-manager+letsencrypt+dns01)
