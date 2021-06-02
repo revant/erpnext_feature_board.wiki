@@ -17,7 +17,7 @@ create_build_image_job(
     git_repo=improvement.fork_url,
     git_branch=improvement.branch,
 )
-# Wait for 5-10 minutes for the build job to complete before proceeding with further findings
+# Wait for 5-10 minutes for the build job to complete before proceeding with further functions
 
 # Create helm release
 # Creates site and ingress gh-imp-2021-00082.test-erpnext.org
