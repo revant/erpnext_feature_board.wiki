@@ -15,7 +15,7 @@ create_build_image_job(
     improvement_name=improvement.name,
     image_tag="version-13",
     git_repo=improvement.fork_url,
-    git_branch=improvement.branch,
+    git_branch=improvement.source_branch,
 )
 # Wait for 5-10 minutes for the build job to complete before proceeding with further functions
 
