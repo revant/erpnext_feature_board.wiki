@@ -12,3 +12,7 @@ Wait for discourse container to start then visit http://discourse.localhost
 - DISCOURSE_PASSWORD: Discourse application password. Default: bitnami123
 
 https://github.com/bitnami/bitnami-docker-discourse#user-and-site-configuration
+
+Note:
+
+- If you've the k3d cluster with ingress running, port 80 will be in use. In that case change the docker-compose.yml to use different port for `disourse.localhost`
