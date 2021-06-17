@@ -16,3 +16,7 @@ https://github.com/bitnami/bitnami-docker-discourse#user-and-site-configuration
 Note:
 
 - If you've the k3d cluster with ingress running, port 80 will be in use. In that case change the docker-compose.yml to use different port for `disourse.localhost`
+
+```shell
+sed -i -e "s|'80:3000'|'8080:3000'|g" docker-compose.yml
+```
