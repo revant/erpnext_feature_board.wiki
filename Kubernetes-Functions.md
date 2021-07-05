@@ -2,7 +2,7 @@ check `k8s.py`
 
 ```python
 import frappe
-from erpnext_feature_board.k8s import (
+from erpnext_feature_board.client.k8s import (
     create_build_image_job,
     create_helm_release,
     delete_helm_release,
